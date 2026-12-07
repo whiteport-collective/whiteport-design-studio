@@ -9,7 +9,7 @@ model: claude-opus-5-5
 tool: claude
 projects: []
 repos: [habitech-team, whiteport-design-studio]
-status: öppen
+status: klar
 tagen_av:
 ---
 
